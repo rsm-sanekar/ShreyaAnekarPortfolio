@@ -44,5 +44,5 @@ Studios and streaming platforms decide what to greenlight, acquire, or promote, 
 
 ## Links
 
-- [Live app](https://netflixanalytics452.streamlit.app/)
+- [Live app](https://content-intelligence-platform452.streamlit.app/)
 - [Code on GitHub](https://github.com/rsm-sanekar/Content-Intelligence-Platform)
