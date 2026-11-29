@@ -65,16 +65,16 @@
   {
     "objectID": "projects/project3/index.html",
     "href": "projects/project3/index.html",
-    "title": "Content Intelligence & Market Insights Platform",
+    "title": "Content Intelligence Platform",
     "section": "",
-    "text": "Built a full-stack content analytics platform to help media companies make data-driven decisions about their content slate. By combining ML forecasting with real-time data ingestion, the platform quantifies genre demand and revenue potential across thousands of titles."
+    "text": "A Streamlit analytics app that turns live TMDB movie and TV data into content strategy insights: what is in the market, what drives performance, where the gaps are, and which content to prioritize next."
   },
   {
     "objectID": "projects/project3/index.html#overview",
     "href": "projects/project3/index.html#overview",
-    "title": "Content Intelligence & Market Insights Platform",
+    "title": "Content Intelligence Platform",
     "section": "",
-    "text": "Built a full-stack content analytics platform to help media companies make data-driven decisions about their content slate. By combining ML forecasting with real-time data ingestion, the platform quantifies genre demand and revenue potential across thousands of titles."
+    "text": "A Streamlit analytics app that turns live TMDB movie and TV data into content strategy insights: what is in the market, what drives performance, where the gaps are, and which content to prioritize next."
   },
   {
     "objectID": "projects/project3/index.html#problem-statement",
@@ -107,14 +107,14 @@
   {
     "objectID": "projects/project3/index.html#tech-stack",
     "href": "projects/project3/index.html#tech-stack",
-    "title": "Content Intelligence & Market Insights Platform",
+    "title": "Content Intelligence Platform",
     "section": "Tech Stack",
-    "text": "Tech Stack\nPython · Streamlit · LightGBM · XGBoost · Prophet · TMDB API · Pandas · Scikit-learn · REST APIs"
+    "text": "Tech Stack\nPython · Streamlit · Pandas · Plotly · Scikit-learn · LightGBM · XGBoost · Prophet · TMDB API"
   },
   {
     "objectID": "projects/project3/index.html#links",
     "href": "projects/project3/index.html#links",
-    "title": "Content Intelligence & Market Insights Platform",
+    "title": "Content Intelligence Platform",
     "section": "Links",
     "text": "Links\n\nLive app\nCode on GitHub"
   },
@@ -228,7 +228,7 @@
     "href": "resume.html",
     "title": "My Resume",
     "section": "",
-    "text": "Viewing resume inline — download a copy below.\n  \n    \n      \n    \n    Download PDF\n  \n\nDownload PDF file."
+    "text": "View my resume below or download a copy.\n  \n    \n      \n    \n    Download PDF\n  \n\nDownload PDF file."
   },
   {
     "objectID": "posts/card-krueger-1994/index.html",
@@ -389,14 +389,14 @@
     "href": "projects/Project4/index.html",
     "title": "Qualcomm NRE Cost Forecasting",
     "section": "",
-    "text": "MSBA capstone project with Qualcomm’s engineering team to forecast Non-Recurring Engineering (NRE) costs for RFFE chip programs, so engineering leadership could plan material and workforce spend with more confidence."
+    "text": "MSBA capstone project with Qualcomm program teams to forecast Non-Recurring Engineering (NRE) costs for RFFE chip programs, so leadership could plan material and workforce spend with more confidence."
   },
   {
     "objectID": "projects/Project4/index.html#overview",
     "href": "projects/Project4/index.html#overview",
     "title": "Qualcomm NRE Cost Forecasting",
     "section": "",
-    "text": "MSBA capstone project with Qualcomm’s engineering team to forecast Non-Recurring Engineering (NRE) costs for RFFE chip programs, so engineering leadership could plan material and workforce spend with more confidence."
+    "text": "MSBA capstone project with Qualcomm program teams to forecast Non-Recurring Engineering (NRE) costs for RFFE chip programs, so leadership could plan material and workforce spend with more confidence."
   },
   {
     "objectID": "projects/Project4/index.html#problem-statement",
@@ -410,7 +410,7 @@
     "href": "projects/Project4/index.html#approach",
     "title": "Qualcomm NRE Cost Forecasting",
     "section": "Approach",
-    "text": "Approach\n\nEngineered features across 198K subledger transactions to capture program, cost category, and timing patterns\nTrained and compared Random Forest and XGBoost models for cost forecasting\nDelivered budget forecasts with scenario-based and what-if analysis so leadership could test planning assumptions\nShipped the forecasts through an interactive Streamlit dashboard"
+    "text": "Approach\n\nDerived features from 198K subledger transactions to capture program, cost category, and timing patterns\nTrained and compared Random Forest and XGBoost models for cost forecasting\nDelivered budget forecasts with scenario-based and what-if analysis so leadership could test planning assumptions\nShipped the forecasts through an interactive Streamlit dashboard"
   },
   {
     "objectID": "projects/Project4/index.html#key-contributions",
@@ -438,14 +438,14 @@
     "href": "projects.html",
     "title": "My Projects",
     "section": "",
-    "text": "AI-Powered Employee Onboarding Agent\n\n\n\nPython\n\nGenAI\n\nRAG\n\nAgentic AI\n\nFastAPI\n\nReact\n\n\n\nAgentic AI onboarding platform for new sales reps with RAG retrieval, LLM orchestration, and human-in-the-loop approvals, validated with 153 tests and a DeepEval suite\n\n\n\nJun 4, 2026\n\n\n\n\n\n\n\n\n\n\nQualcomm NRE Cost Forecasting\n\n\n\nPython\n\nMachine Learning\n\nForecasting\n\nStreamlit\n\n\n\nMSBA capstone with Qualcomm: Random Forest and XGBoost models over 198K subledger transactions to forecast Non-Recurring Engineering costs, delivered through a Streamlit…\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\nCustomer Analytics & Targeting: Intuit Case Study\n\n\n\nPython\n\nMachine Learning\n\nCustomer Analytics\n\nRegression\n\n\n\nCustomer targeting model with logistic regression and random forest, using breakeven and ROI analysis to set thresholds, projecting an 18% conversion lift and $410K profit\n\n\n\nFeb 1, 2026\n\n\n\n\n\n\n\n\n\n\nSocial Sentiment & Financial Analytics Dashboard\n\n\n\nTableau\n\nPython\n\nNLP\n\nData Visualization\n\nFinance\n\n\n\n3 interactive Tableau dashboards with NLP-driven sentiment analysis across 25 companies using RoBERTa and VADER, with custom financial metrics\n\n\n\nDec 1, 2025\n\n\n\n\n\n\n\n\n\n\nContent Intelligence & Market Insights Platform\n\n\n\nPython\n\nMachine Learning\n\nStreamlit\n\nAPI\n\nForecasting\n\n\n\nEnsemble forecasting and anomaly detection platform across 10K+ TMDB titles with 6 Streamlit dashboards and real-time API ingestion for slate optimization\n\n\n\nDec 1, 2025\n\n\n\n\n\n\nNo matching items"
+    "text": "AI-Powered Employee Onboarding Agent\n\n\n\nPython\n\nGenAI\n\nRAG\n\nAgentic AI\n\nFastAPI\n\nReact\n\n\n\nAgentic AI onboarding platform for new sales reps with RAG retrieval, LLM orchestration, and human-in-the-loop approvals, validated with 153 tests and a DeepEval suite\n\n\n\nJun 4, 2026\n\n\n\n\n\n\n\n\n\n\nQualcomm NRE Cost Forecasting\n\n\n\nPython\n\nMachine Learning\n\nForecasting\n\nStreamlit\n\n\n\nMSBA capstone with Qualcomm: Random Forest and XGBoost models over 198K subledger transactions to forecast Non-Recurring Engineering costs, delivered through a Streamlit…\n\n\n\nJun 1, 2026\n\n\n\n\n\n\n\n\n\n\nCustomer Analytics & Targeting: Intuit Case Study\n\n\n\nPython\n\nMachine Learning\n\nCustomer Analytics\n\nRegression\n\n\n\nCustomer targeting model with logistic regression and random forest, using breakeven and ROI analysis to set thresholds, projecting an 18% conversion lift and $410K profit\n\n\n\nFeb 1, 2026\n\n\n\n\n\n\n\n\n\n\nSocial Sentiment & Financial Analytics Dashboard\n\n\n\nTableau\n\nPython\n\nNLP\n\nData Visualization\n\nFinance\n\n\n\n3 interactive Tableau dashboards with NLP-driven sentiment analysis across 25 companies using RoBERTa and VADER, with custom financial metrics\n\n\n\nDec 1, 2025\n\n\n\n\n\n\n\n\n\n\nContent Intelligence Platform\n\n\n\nPython\n\nMachine Learning\n\nStreamlit\n\nAPI\n\nForecasting\n\n\n\nStreamlit analytics app over 10K+ TMDB movie and TV titles with 6 dashboards, popularity and hit-probability models, Prophet genre forecasts, and anomaly detection\n\n\n\nDec 1, 2025\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "experience.html",
     "href": "experience.html",
     "title": "Work Experience",
     "section": "",
-    "text": "Experience\n\n\n  \n    Tesla, Inc.\n    Jun 2026 – Sep 2026\n  \n  Data Engineer Intern · Palo Alto, CA\n  \n    Built PySpark and SQL pipelines on Airflow processing ~1 trillion daily telemetry signals into session-level KPIs, establishing the initial metrics framework and creating 3 Tableau dashboards to track feature adoption, savings, and solar usage\n    Increased user coverage by ~90x by extending PySpark session logic and unifying Airflow pipelines, eliminating redundant scans of batch tables and reducing compute cost by ~15% per run through partitioning and broadcast joins\n    Scaled energy-export reporting from 1 to 4 platforms using partitioned Apache Iceberg tables and automated data quality checks in Airflow, enabling consistent and trusted metrics across platforms\n  \n\n\n\n  \n    Qualcomm, Inc.\n    Apr 2026 – Jun 2026\n  \n  Data Analyst Intern (MSBA Capstone) · San Diego, CA\n  \n    Partnered with Qualcomm's engineering team to forecast Non-Recurring Engineering costs for RFFE chip programs, applying feature engineering across 198K subledger transactions and training Random Forest and XGBoost models\n    Delivered budget forecasts with scenario-based and what-if analysis to support material and workforce planning for engineering leadership via an interactive Streamlit dashboard\n  \n\n\n\n  \n    Addepar, Inc.\n    Dec 2023 – May 2025\n  \n  Data Engineer · Pune, India\n  \n    Led onboarding for 8+ enterprise clients managing $500M+ in assets by building ETL pipelines for trade, position, and cash data, cutting onboarding time by 25%\n    Standardized multi-custodian portfolio data by building Python-based transformation workflows in Azure Databricks, eliminating 90+ hours of monthly manual review and delivering analysis-ready data models\n    Built validation checks in Python and SQL and conducted root cause analysis to flag and prioritize high-risk pricing and performance discrepancies by materiality, achieving 98% accuracy and preventing reporting errors across portfolios\n  \n\n\n\n  \n    Fiserv, Inc.\n    Jul 2021 – Dec 2023\n  \n  Data Engineer · Pune, India\n  \n    Delivered 5 enterprise data transformation programs with zero data loss, migrating $2B+ in deposit and loan data via SSIS and SQL Server across full platform conversions\n    Developed 90+ optimized T-SQL procedures to transform and analyze high-volume transactional and ledger data, resolving bottlenecks to cut batch time from 5 to 3 hours per cycle\n    Identified reconciliation gaps through SQL data profiling and built a single source-of-truth data model for financial data, reducing manual reconciliation from 110+ to 15 hours per bank\n    Collaborated with business stakeholders to translate regulatory, operational, and product requirements into ETL workflows, relational data models, and schemas, ensuring compliance and system integrity during migrations\n  \n\n\nEducation\n\n\n  \n    \n      M.S. in Business Analytics\n      University of California, San Diego · Dec 2026\n      Coursework: Scalable Analytics (Spark, AWS, Data Warehousing), GenAI for Business (Agentic AI, RAG, LLMs), Business Intelligence (Tableau), Analytics & Statistical Modeling (Correlation Analysis, A/B Testing, Cohort Analysis)\n    \n  \n  \n    \n      B.Tech. in Information Technology\n      MKSSS's Cummins College of Engineering for Women, Pune · Jun 2021\n      🏆 Represented India at the World Chess Championship during undergraduate studies\n    \n  \n\n\nSkills\n\n\n  \n    Languages & Query\n    \n      Python\n      SQL\n      T-SQL\n      PostgreSQL\n      SparkSQL\n    \n  \n  \n    Data Engineering\n    \n      PySpark\n      Airflow\n      dbt\n      Trino\n      Apache Iceberg\n      SSIS\n      ETL/ELT\n      Data Modeling\n    \n  \n  \n    Cloud & Platforms\n    \n      Databricks\n      Snowflake\n      AWS S3\n      Redshift\n      Docker\n      CI/CD\n      Git\n    \n  \n  \n    BI & Visualization\n    \n      Tableau\n      Power BI\n      Streamlit\n      Excel\n    \n  \n  \n    ML & Statistics\n    \n      Scikit-learn\n      XGBoost\n      Anomaly Detection\n      Hypothesis Testing\n      Regression\n    \n  \n  \n    AI & Automation\n    \n      RAG\n      Agentic Workflows\n      Vector Databases\n      MCP\n      LLM APIs"
+    "text": "Experience\n\n\n  \n    Tesla, Inc.\n    Jun 2026 – Sep 2026\n  \n  Data Engineer Intern · Palo Alto, CA\n  \n    Built end-to-end Smart Charging data pipelines processing 1T+ daily telemetry signals, modeling session-level schemas and KPIs in PySpark, SQL, and Airflow supporting 3 Tableau dashboards to track fleet adoption, usage, and savings\n    Expanded tracked-user coverage 90x across 4 vehicle platforms by extending cycle-level to session-level metrics on partitioned Apache Iceberg tables in AWS S3 data lake with historical backfills\n    Reduced compute costs by 15% per run by consolidating redundant Airflow DAGs onto a shared intermediate table while extending the lookback window from 3 to 10 days, with automated data quality and freshness checks\n  \n\n\n\n  \n    Addepar, Inc.\n    Dec 2023 – May 2025\n  \n  Data Engineer · Pune, India\n  \n    Led investment data onboarding for 8+ enterprise clients managing $500M+ in assets, building production ETL pipelines for trade, position, cash, and portfolio feeds while cutting onboarding time by 25%\n    Automated multi-custodian portfolio integration through Python workflows in Azure Databricks, eliminating 90+ hours per month of manual review and delivering analysis-ready datasets\n    Engineered automated Python and SQL validation checks with root cause analysis to flag pricing and performance discrepancies, achieving 98% accuracy and preventing client reporting errors\n  \n\n\n\n  \n    Fiserv, Inc.\n    Jul 2021 – Dec 2023\n  \n  Data Engineer · Pune, India\n  \n    Delivered 5 enterprise data migrations totaling $2B+ in deposit and loan balances with zero data loss, building SSIS and SQL Server ETL pipelines across core-banking platform conversions\n    Developed and optimized 90+ T-SQL procedures on high-volume transactional and financial ledger datasets through query performance tuning, cutting batch processing time by 40%, from 5 to 3 hours per cycle\n    Built a standardized SQL data profiling and conversion framework with built-in validation, reducing manual reconciliation by 86%, from 110+ to 15 hours per bank\n    Translated regulatory and product requirements from cross-functional teams into source-to-target mappings, data models, and ETL workflows, ensuring data governance and compliance during migrations\n  \n\n\nEducation\n\n\n  \n    \n      M.S. in Business Analytics\n      University of California, San Diego · Dec 2026\n      Coursework: Scalable Analytics (Spark, AWS, Data Warehousing), GenAI for Business (Agentic AI, RAG, LLMs), Business Intelligence (Tableau), Analytics & Statistical Modeling (Correlation Analysis, A/B Testing, Cohort Analysis)\n    \n  \n  \n    \n      B.Tech. in Information Technology\n      Cummins College of Engineering for Women, Pune, India · Jun 2021\n      🏆 Represented India at the World Chess Championship during undergraduate studies\n    \n  \n\n\nSkills\n\n\n  \n    Languages & Tools\n    \n      Python (Pandas)\n      SQL\n      SparkSQL\n      PostgreSQL\n      T-SQL\n      Git\n      CI/CD\n      Tableau\n      Power BI\n    \n  \n  \n    Processing & Orchestration\n    \n      Apache Spark\n      Airflow\n      dbt\n      Kafka\n      Trino\n      Apache Iceberg\n      SSIS\n    \n  \n  \n    Cloud & Data Warehousing\n    \n      AWS (S3, Redshift, Glue)\n      Databricks\n      Snowflake\n      Data Modeling\n      ETL/ELT\n      Database Design\n    \n  \n  \n    Machine Learning & Statistics\n    \n      Regression\n      Random Forest\n      XGBoost\n      A/B Testing\n      Hypothesis Testing\n    \n  \n  \n    Generative AI & Tools\n    \n      RAG\n      Agentic Workflows\n      LLM Evaluation\n      Claude Code\n      Cursor\n      Vector Databases"
   },
   {
     "objectID": "posts/git-clean-history/clean-git-history.html#the-part-tutorials-skip",
@@ -578,7 +578,7 @@
     "href": "projects/project5/index.html#what-i-built",
     "title": "AI-Powered Employee Onboarding Agent",
     "section": "What I built",
-    "text": "What I built\n\n7 LLM skills and 2 deterministic automations, chained through a shared JSON envelope with confidence scores and review flags\nSelf-improving ChromaDB vector store: semantic search for the AI Tutor over a 16-document knowledge base, with approved answers written back into the index, plus BM25 retrieval for the pipeline steps that build personalized training plans and mentor matches\nHallucination guards: generated plans are checked against a module allow-list, and certification verdicts are recomputed server-side from the scores\nMCP servers that expose the data and workflow steps as tools an agent can call\nFastAPI orchestrator and a React UI with 9 screens across manager and trainee views"
+    "text": "What I built\n\n7 LLM skills and 2 deterministic automations, chained through a shared JSON envelope with confidence scores and review flags\nFeedback-driven ChromaDB vector store: semantic search for the AI Tutor over a 16-document knowledge base, with approved answers written back into the index, plus BM25 retrieval for the pipeline steps that build personalized training plans and mentor matches\nHallucination guards: generated plans are checked against a module allow-list, and certification verdicts are recomputed server-side from the scores\nMCP servers that expose the data and workflow steps as tools an agent can call\nFastAPI orchestrator and a React UI with 9 screens across manager and trainee views"
   },
   {
     "objectID": "projects/project5/index.html#results",
@@ -600,5 +600,33 @@
     "title": "Customer Analytics & Targeting: Intuit Case Study",
     "section": "Problem",
     "text": "Problem\nMailing every customer is expensive and most won’t respond. The business needed a way to rank customers by response likelihood and a clear rule for where to stop targeting."
+  },
+  {
+    "objectID": "projects/project3/index.html#problem",
+    "href": "projects/project3/index.html#problem",
+    "title": "Content Intelligence Platform",
+    "section": "Problem",
+    "text": "Problem\nStudios and streaming platforms decide what to greenlight, acquire, or promote, and those calls are often made on intuition. This app gives a data-driven view of genre demand, release timing, and the expected performance of a proposed title."
+  },
+  {
+    "objectID": "projects/project3/index.html#data-pipeline",
+    "href": "projects/project3/index.html#data-pipeline",
+    "title": "Content Intelligence Platform",
+    "section": "Data pipeline",
+    "text": "Data pipeline\n\nPulls 10,000+ unique titles from 11 TMDB endpoints (popular, top rated, now playing, upcoming, on the air, trending, and discover)\nFetches requests concurrently through a thread pool with connection pooling, which keeps a full refresh fast\nDeduplicates titles, maps genres, and builds a custom engagement score that combines popularity with vote quality weighted by vote count\nCaches results for one hour so navigation and filtering stay responsive"
+  },
+  {
+    "objectID": "projects/project3/index.html#dashboards",
+    "href": "projects/project3/index.html#dashboards",
+    "title": "Content Intelligence Platform",
+    "section": "Dashboards",
+    "text": "Dashboards\n\n\n\n\n\n\n\n\nStage\nDashboard\nQuestion it answers\n\n\n\n\nExplore\nContent Universe\nWhat content exists, and how do quality and popularity relate?\n\n\nUnderstand\nPerformance Deep Dive\nWhich metrics and patterns are linked to strong performance?\n\n\nIdentify\nMarket Opportunities\nWhich genres are underserved, and when should titles be released?\n\n\nPredict\nRecommendation Copilot\nFor a given genre, content type, and release quarter, what popularity and hit probability can be expected?\n\n\nForecast\nPredictive Forecasting\nHow are the top genres likely to trend over the next 12 months?\n\n\nDecide\nHead-to-Head Comparison\nGenre vs. genre or title vs. title: which option is stronger, and on which metrics?"
+  },
+  {
+    "objectID": "projects/project3/index.html#models",
+    "href": "projects/project3/index.html#models",
+    "title": "Content Intelligence Platform",
+    "section": "Models",
+    "text": "Models\n\nLightGBM regressor (XGBoost fallback): predicts popularity for a proposed title\nRandom Forest classifier: estimates the probability that a title lands in the top 25% for engagement\nProphet: 12-month genre trend forecasts with yearly seasonality\nIsolation Forest: flags unusual titles across popularity, rating, vote count, and engagement"
   }
 ]

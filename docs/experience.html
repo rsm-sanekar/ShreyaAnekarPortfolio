@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -38,14 +38,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-bb5ce4f09c3d713477d34b1921f208f7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2f26042ee04390a409193c36bb3e8631.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,19 +79,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Shreya Anekar</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -119,6 +119,7 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -128,7 +129,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -340,21 +341,9 @@ h2 {
   </div>
   <div class="exp-role">Data Engineer Intern · Palo Alto, CA</div>
   <ul class="exp-bullets">
-    <li>Built PySpark and SQL pipelines on Airflow processing <span class="exp-highlight">~1 trillion daily telemetry signals</span> into session-level KPIs, establishing the initial metrics framework and creating 3 Tableau dashboards to track feature adoption, savings, and solar usage</li>
-    <li>Increased user coverage by <strong>~90x</strong> by extending PySpark session logic and unifying Airflow pipelines, eliminating redundant scans of batch tables and <strong>reducing compute cost by ~15% per run</strong> through partitioning and broadcast joins</li>
-    <li>Scaled energy-export reporting from <strong>1 to 4 platforms</strong> using partitioned <span class="exp-highlight">Apache Iceberg</span> tables and automated data quality checks in Airflow, enabling consistent and trusted metrics across platforms</li>
-  </ul>
-</div>
-
-<div class="exp-entry">
-  <div class="exp-header">
-    <div class="exp-company">Qualcomm, Inc.</div>
-    <div class="exp-dates">Apr 2026 – Jun 2026</div>
-  </div>
-  <div class="exp-role">Data Analyst Intern (MSBA Capstone) · San Diego, CA</div>
-  <ul class="exp-bullets">
-    <li>Partnered with Qualcomm's engineering team to forecast Non-Recurring Engineering costs for RFFE chip programs, applying feature engineering across <span class="exp-highlight">198K subledger transactions</span> and training Random Forest and XGBoost models</li>
-    <li>Delivered budget forecasts with scenario-based and what-if analysis to support material and workforce planning for engineering leadership via an interactive Streamlit dashboard</li>
+    <li>Built end-to-end Smart Charging data pipelines processing <span class="exp-highlight">1T+ daily telemetry signals</span>, modeling session-level schemas and KPIs in PySpark, SQL, and Airflow supporting 3 Tableau dashboards to track fleet adoption, usage, and savings</li>
+    <li>Expanded tracked-user coverage <strong>90x</strong> across 4 vehicle platforms by extending cycle-level to session-level metrics on partitioned <span class="exp-highlight">Apache Iceberg</span> tables in AWS S3 data lake with historical backfills</li>
+    <li>Reduced compute costs by <strong>15% per run</strong> by consolidating redundant Airflow DAGs onto a shared intermediate table while extending the lookback window from 3 to 10 days, with automated data quality and freshness checks</li>
   </ul>
 </div>
 
@@ -365,9 +354,9 @@ h2 {
   </div>
   <div class="exp-role">Data Engineer · Pune, India</div>
   <ul class="exp-bullets">
-    <li>Led onboarding for <span class="exp-highlight">8+ enterprise clients</span> managing $500M+ in assets by building ETL pipelines for trade, position, and cash data, <strong>cutting onboarding time by 25%</strong></li>
-    <li>Standardized multi-custodian portfolio data by building Python-based transformation workflows in <span class="exp-highlight">Azure Databricks</span>, eliminating 90+ hours of monthly manual review and delivering analysis-ready data models</li>
-    <li>Built validation checks in Python and SQL and conducted root cause analysis to flag and prioritize high-risk pricing and performance discrepancies by materiality, achieving <strong>98% accuracy</strong> and preventing reporting errors across portfolios</li>
+    <li>Led investment data onboarding for <span class="exp-highlight">8+ enterprise clients</span> managing $500M+ in assets, building production ETL pipelines for trade, position, cash, and portfolio feeds while <strong>cutting onboarding time by 25%</strong></li>
+    <li>Automated multi-custodian portfolio integration through Python workflows in <span class="exp-highlight">Azure Databricks</span>, eliminating <strong>90+ hours per month</strong> of manual review and delivering analysis-ready datasets</li>
+    <li>Engineered automated Python and SQL validation checks with root cause analysis to flag pricing and performance discrepancies, achieving <strong>98% accuracy</strong> and preventing client reporting errors</li>
   </ul>
 </div>
 
@@ -378,10 +367,10 @@ h2 {
   </div>
   <div class="exp-role">Data Engineer · Pune, India</div>
   <ul class="exp-bullets">
-    <li>Delivered <span class="exp-highlight">5 enterprise data transformation programs</span> with zero data loss, migrating $2B+ in deposit and loan data via SSIS and SQL Server across full platform conversions</li>
-    <li>Developed <strong>90+ optimized T-SQL procedures</strong> to transform and analyze high-volume transactional and ledger data, resolving bottlenecks to <strong>cut batch time from 5 to 3 hours per cycle</strong></li>
-    <li>Identified reconciliation gaps through SQL data profiling and built a single source-of-truth data model for financial data, <strong>reducing manual reconciliation from 110+ to 15 hours per bank</strong></li>
-    <li>Collaborated with business stakeholders to translate regulatory, operational, and product requirements into ETL workflows, relational data models, and schemas, ensuring compliance and system integrity during migrations</li>
+    <li>Delivered <span class="exp-highlight">5 enterprise data migrations</span> totaling $2B+ in deposit and loan balances with <strong>zero data loss</strong>, building SSIS and SQL Server ETL pipelines across core-banking platform conversions</li>
+    <li>Developed and optimized <strong>90+ T-SQL procedures</strong> on high-volume transactional and financial ledger datasets through query performance tuning, <strong>cutting batch processing time by 40%</strong>, from 5 to 3 hours per cycle</li>
+    <li>Built a standardized SQL data profiling and conversion framework with built-in validation, <strong>reducing manual reconciliation by 86%</strong>, from 110+ to 15 hours per bank</li>
+    <li>Translated regulatory and product requirements from cross-functional teams into source-to-target mappings, data models, and ETL workflows, ensuring data governance and compliance during migrations</li>
   </ul>
 </div>
 
@@ -398,7 +387,7 @@ h2 {
   <div class="edu-entry">
     <div>
       <div class="edu-degree">B.Tech. in Information Technology</div>
-      <div class="edu-school">MKSSS's Cummins College of Engineering for Women, Pune · Jun 2021</div>
+      <div class="edu-school">Cummins College of Engineering for Women, Pune, India · Jun 2021</div>
       <div class="edu-coursework">🏆 Represented <strong>India</strong> at the World Chess Championship during undergraduate studies</div>
     </div>
   </div>
@@ -408,67 +397,61 @@ h2 {
 
 <div class="skills-grid">
   <div class="skill-group">
-    <div class="skill-group-label">Languages &amp; Query</div>
+    <div class="skill-group-label">Languages &amp; Tools</div>
     <div class="skill-tags">
-      <span class="skill-tag">Python</span>
+      <span class="skill-tag">Python (Pandas)</span>
       <span class="skill-tag">SQL</span>
-      <span class="skill-tag">T-SQL</span>
-      <span class="skill-tag">PostgreSQL</span>
       <span class="skill-tag">SparkSQL</span>
+      <span class="skill-tag">PostgreSQL</span>
+      <span class="skill-tag">T-SQL</span>
+      <span class="skill-tag">Git</span>
+      <span class="skill-tag">CI/CD</span>
+      <span class="skill-tag">Tableau</span>
+      <span class="skill-tag">Power BI</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">Data Engineering</div>
+    <div class="skill-group-label">Processing &amp; Orchestration</div>
     <div class="skill-tags">
-      <span class="skill-tag">PySpark</span>
+      <span class="skill-tag">Apache Spark</span>
       <span class="skill-tag">Airflow</span>
       <span class="skill-tag">dbt</span>
+      <span class="skill-tag">Kafka</span>
       <span class="skill-tag">Trino</span>
       <span class="skill-tag">Apache Iceberg</span>
       <span class="skill-tag">SSIS</span>
-      <span class="skill-tag">ETL/ELT</span>
-      <span class="skill-tag">Data Modeling</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">Cloud &amp; Platforms</div>
+    <div class="skill-group-label">Cloud &amp; Data Warehousing</div>
     <div class="skill-tags">
+      <span class="skill-tag">AWS (S3, Redshift, Glue)</span>
       <span class="skill-tag">Databricks</span>
       <span class="skill-tag">Snowflake</span>
-      <span class="skill-tag">AWS S3</span>
-      <span class="skill-tag">Redshift</span>
-      <span class="skill-tag">Docker</span>
-      <span class="skill-tag">CI/CD</span>
-      <span class="skill-tag">Git</span>
+      <span class="skill-tag">Data Modeling</span>
+      <span class="skill-tag">ETL/ELT</span>
+      <span class="skill-tag">Database Design</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">BI &amp; Visualization</div>
+    <div class="skill-group-label">Machine Learning &amp; Statistics</div>
     <div class="skill-tags">
-      <span class="skill-tag">Tableau</span>
-      <span class="skill-tag">Power BI</span>
-      <span class="skill-tag">Streamlit</span>
-      <span class="skill-tag">Excel</span>
-    </div>
-  </div>
-  <div class="skill-group">
-    <div class="skill-group-label">ML &amp; Statistics</div>
-    <div class="skill-tags">
-      <span class="skill-tag">Scikit-learn</span>
-      <span class="skill-tag">XGBoost</span>
-      <span class="skill-tag">Anomaly Detection</span>
-      <span class="skill-tag">Hypothesis Testing</span>
       <span class="skill-tag">Regression</span>
+      <span class="skill-tag">Random Forest</span>
+      <span class="skill-tag">XGBoost</span>
+      <span class="skill-tag">A/B Testing</span>
+      <span class="skill-tag">Hypothesis Testing</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">AI &amp; Automation</div>
+    <div class="skill-group-label">Generative AI &amp; Tools</div>
     <div class="skill-tags">
       <span class="skill-tag">RAG</span>
       <span class="skill-tag">Agentic Workflows</span>
+      <span class="skill-tag">LLM Evaluation</span>
+      <span class="skill-tag">Claude Code</span>
+      <span class="skill-tag">Cursor</span>
       <span class="skill-tag">Vector Databases</span>
-      <span class="skill-tag">MCP</span>
-      <span class="skill-tag">LLM APIs</span>
     </div>
   </div>
 </div>
@@ -556,7 +539,8 @@ h2 {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -565,8 +549,69 @@ h2 {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -580,6 +625,7 @@ h2 {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -742,44 +788,54 @@ h2 {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -877,6 +933,9 @@ h2 {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

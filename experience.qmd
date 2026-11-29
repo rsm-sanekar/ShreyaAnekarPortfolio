@@ -194,21 +194,9 @@ h2 {
   </div>
   <div class="exp-role">Data Engineer Intern · Palo Alto, CA</div>
   <ul class="exp-bullets">
-    <li>Built PySpark and SQL pipelines on Airflow processing <span class="exp-highlight">~1 trillion daily telemetry signals</span> into session-level KPIs, establishing the initial metrics framework and creating 3 Tableau dashboards to track feature adoption, savings, and solar usage</li>
-    <li>Increased user coverage by <strong>~90x</strong> by extending PySpark session logic and unifying Airflow pipelines, eliminating redundant scans of batch tables and <strong>reducing compute cost by ~15% per run</strong> through partitioning and broadcast joins</li>
-    <li>Scaled energy-export reporting from <strong>1 to 4 platforms</strong> using partitioned <span class="exp-highlight">Apache Iceberg</span> tables and automated data quality checks in Airflow, enabling consistent and trusted metrics across platforms</li>
-  </ul>
-</div>
-
-<div class="exp-entry">
-  <div class="exp-header">
-    <div class="exp-company">Qualcomm, Inc.</div>
-    <div class="exp-dates">Apr 2026 – Jun 2026</div>
-  </div>
-  <div class="exp-role">Data Analyst Intern (MSBA Capstone) · San Diego, CA</div>
-  <ul class="exp-bullets">
-    <li>Partnered with Qualcomm's engineering team to forecast Non-Recurring Engineering costs for RFFE chip programs, applying feature engineering across <span class="exp-highlight">198K subledger transactions</span> and training Random Forest and XGBoost models</li>
-    <li>Delivered budget forecasts with scenario-based and what-if analysis to support material and workforce planning for engineering leadership via an interactive Streamlit dashboard</li>
+    <li>Built end-to-end Smart Charging data pipelines processing <span class="exp-highlight">1T+ daily telemetry signals</span>, modeling session-level schemas and KPIs in PySpark, SQL, and Airflow supporting 3 Tableau dashboards to track fleet adoption, usage, and savings</li>
+    <li>Expanded tracked-user coverage <strong>90x</strong> across 4 vehicle platforms by extending cycle-level to session-level metrics on partitioned <span class="exp-highlight">Apache Iceberg</span> tables in AWS S3 data lake with historical backfills</li>
+    <li>Reduced compute costs by <strong>15% per run</strong> by consolidating redundant Airflow DAGs onto a shared intermediate table while extending the lookback window from 3 to 10 days, with automated data quality and freshness checks</li>
   </ul>
 </div>
 
@@ -219,9 +207,9 @@ h2 {
   </div>
   <div class="exp-role">Data Engineer · Pune, India</div>
   <ul class="exp-bullets">
-    <li>Led onboarding for <span class="exp-highlight">8+ enterprise clients</span> managing $500M+ in assets by building ETL pipelines for trade, position, and cash data, <strong>cutting onboarding time by 25%</strong></li>
-    <li>Standardized multi-custodian portfolio data by building Python-based transformation workflows in <span class="exp-highlight">Azure Databricks</span>, eliminating 90+ hours of monthly manual review and delivering analysis-ready data models</li>
-    <li>Built validation checks in Python and SQL and conducted root cause analysis to flag and prioritize high-risk pricing and performance discrepancies by materiality, achieving <strong>98% accuracy</strong> and preventing reporting errors across portfolios</li>
+    <li>Led investment data onboarding for <span class="exp-highlight">8+ enterprise clients</span> managing $500M+ in assets, building production ETL pipelines for trade, position, cash, and portfolio feeds while <strong>cutting onboarding time by 25%</strong></li>
+    <li>Automated multi-custodian portfolio integration through Python workflows in <span class="exp-highlight">Azure Databricks</span>, eliminating <strong>90+ hours per month</strong> of manual review and delivering analysis-ready datasets</li>
+    <li>Engineered automated Python and SQL validation checks with root cause analysis to flag pricing and performance discrepancies, achieving <strong>98% accuracy</strong> and preventing client reporting errors</li>
   </ul>
 </div>
 
@@ -232,10 +220,10 @@ h2 {
   </div>
   <div class="exp-role">Data Engineer · Pune, India</div>
   <ul class="exp-bullets">
-    <li>Delivered <span class="exp-highlight">5 enterprise data transformation programs</span> with zero data loss, migrating $2B+ in deposit and loan data via SSIS and SQL Server across full platform conversions</li>
-    <li>Developed <strong>90+ optimized T-SQL procedures</strong> to transform and analyze high-volume transactional and ledger data, resolving bottlenecks to <strong>cut batch time from 5 to 3 hours per cycle</strong></li>
-    <li>Identified reconciliation gaps through SQL data profiling and built a single source-of-truth data model for financial data, <strong>reducing manual reconciliation from 110+ to 15 hours per bank</strong></li>
-    <li>Collaborated with business stakeholders to translate regulatory, operational, and product requirements into ETL workflows, relational data models, and schemas, ensuring compliance and system integrity during migrations</li>
+    <li>Delivered <span class="exp-highlight">5 enterprise data migrations</span> totaling $2B+ in deposit and loan balances with <strong>zero data loss</strong>, building SSIS and SQL Server ETL pipelines across core-banking platform conversions</li>
+    <li>Developed and optimized <strong>90+ T-SQL procedures</strong> on high-volume transactional and financial ledger datasets through query performance tuning, <strong>cutting batch processing time by 40%</strong>, from 5 to 3 hours per cycle</li>
+    <li>Built a standardized SQL data profiling and conversion framework with built-in validation, <strong>reducing manual reconciliation by 86%</strong>, from 110+ to 15 hours per bank</li>
+    <li>Translated regulatory and product requirements from cross-functional teams into source-to-target mappings, data models, and ETL workflows, ensuring data governance and compliance during migrations</li>
   </ul>
 </div>
 
@@ -252,7 +240,7 @@ h2 {
   <div class="edu-entry">
     <div>
       <div class="edu-degree">B.Tech. in Information Technology</div>
-      <div class="edu-school">MKSSS's Cummins College of Engineering for Women, Pune · Jun 2021</div>
+      <div class="edu-school">Cummins College of Engineering for Women, Pune, India · Jun 2021</div>
       <div class="edu-coursework">🏆 Represented <strong>India</strong> at the World Chess Championship during undergraduate studies</div>
     </div>
   </div>
@@ -262,67 +250,61 @@ h2 {
 
 <div class="skills-grid">
   <div class="skill-group">
-    <div class="skill-group-label">Languages &amp; Query</div>
+    <div class="skill-group-label">Languages &amp; Tools</div>
     <div class="skill-tags">
-      <span class="skill-tag">Python</span>
+      <span class="skill-tag">Python (Pandas)</span>
       <span class="skill-tag">SQL</span>
-      <span class="skill-tag">T-SQL</span>
-      <span class="skill-tag">PostgreSQL</span>
       <span class="skill-tag">SparkSQL</span>
+      <span class="skill-tag">PostgreSQL</span>
+      <span class="skill-tag">T-SQL</span>
+      <span class="skill-tag">Git</span>
+      <span class="skill-tag">CI/CD</span>
+      <span class="skill-tag">Tableau</span>
+      <span class="skill-tag">Power BI</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">Data Engineering</div>
+    <div class="skill-group-label">Processing &amp; Orchestration</div>
     <div class="skill-tags">
-      <span class="skill-tag">PySpark</span>
+      <span class="skill-tag">Apache Spark</span>
       <span class="skill-tag">Airflow</span>
       <span class="skill-tag">dbt</span>
+      <span class="skill-tag">Kafka</span>
       <span class="skill-tag">Trino</span>
       <span class="skill-tag">Apache Iceberg</span>
       <span class="skill-tag">SSIS</span>
-      <span class="skill-tag">ETL/ELT</span>
-      <span class="skill-tag">Data Modeling</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">Cloud &amp; Platforms</div>
+    <div class="skill-group-label">Cloud &amp; Data Warehousing</div>
     <div class="skill-tags">
+      <span class="skill-tag">AWS (S3, Redshift, Glue)</span>
       <span class="skill-tag">Databricks</span>
       <span class="skill-tag">Snowflake</span>
-      <span class="skill-tag">AWS S3</span>
-      <span class="skill-tag">Redshift</span>
-      <span class="skill-tag">Docker</span>
-      <span class="skill-tag">CI/CD</span>
-      <span class="skill-tag">Git</span>
+      <span class="skill-tag">Data Modeling</span>
+      <span class="skill-tag">ETL/ELT</span>
+      <span class="skill-tag">Database Design</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">BI &amp; Visualization</div>
+    <div class="skill-group-label">Machine Learning &amp; Statistics</div>
     <div class="skill-tags">
-      <span class="skill-tag">Tableau</span>
-      <span class="skill-tag">Power BI</span>
-      <span class="skill-tag">Streamlit</span>
-      <span class="skill-tag">Excel</span>
-    </div>
-  </div>
-  <div class="skill-group">
-    <div class="skill-group-label">ML &amp; Statistics</div>
-    <div class="skill-tags">
-      <span class="skill-tag">Scikit-learn</span>
-      <span class="skill-tag">XGBoost</span>
-      <span class="skill-tag">Anomaly Detection</span>
-      <span class="skill-tag">Hypothesis Testing</span>
       <span class="skill-tag">Regression</span>
+      <span class="skill-tag">Random Forest</span>
+      <span class="skill-tag">XGBoost</span>
+      <span class="skill-tag">A/B Testing</span>
+      <span class="skill-tag">Hypothesis Testing</span>
     </div>
   </div>
   <div class="skill-group">
-    <div class="skill-group-label">AI &amp; Automation</div>
+    <div class="skill-group-label">Generative AI &amp; Tools</div>
     <div class="skill-tags">
       <span class="skill-tag">RAG</span>
       <span class="skill-tag">Agentic Workflows</span>
+      <span class="skill-tag">LLM Evaluation</span>
+      <span class="skill-tag">Claude Code</span>
+      <span class="skill-tag">Cursor</span>
       <span class="skill-tag">Vector Databases</span>
-      <span class="skill-tag">MCP</span>
-      <span class="skill-tag">LLM APIs</span>
     </div>
   </div>
 </div>
