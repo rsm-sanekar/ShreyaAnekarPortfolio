@@ -9,7 +9,7 @@ date: "2026-06-04"
 
 An AI coworker that takes a new Sales Development Rep from offer letter to certification. It drafts a personalized onboarding plan, matches a mentor, answers product and policy questions with citations, runs practice cold calls, scores real calls, and produces an evidence-backed certification recommendation. Every AI output stops at a human approve, edit, reject, or escalate gate, and every decision is logged.
 
-**Code:** [github.com/rsm-sanekar/sdr-onboarding-agent](https://github.com/rsm-sanekar/sdr-onboarding-agent)
+**Code:** [github.com/rsm-sanekar/AI-Powered-Employee-Onboarding-Agent](https://github.com/rsm-sanekar/AI-Powered-Employee-Onboarding-Agent)
 
 ## Problem
 

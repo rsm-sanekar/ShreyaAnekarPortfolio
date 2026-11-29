@@ -13,7 +13,7 @@ Personal website with my experience, projects, and blog.
 
 ## Featured projects
 
-- [AI-Powered Employee Onboarding Agent](https://github.com/rsm-sanekar/sdr-onboarding-agent): agentic AI onboarding platform with RAG, LLM orchestration, and human-in-the-loop approvals
+- [AI-Powered Employee Onboarding Agent](https://github.com/rsm-sanekar/AI-Powered-Employee-Onboarding-Agent): agentic AI onboarding platform with RAG, LLM orchestration, and human-in-the-loop approvals
 - [Content Intelligence Platform](https://github.com/rsm-sanekar/Content-Intelligence-Platform): Streamlit analytics app on TMDB data with forecasting and anomaly detection ([live app](https://netflixanalytics452.streamlit.app/))
 
 ## Contact
