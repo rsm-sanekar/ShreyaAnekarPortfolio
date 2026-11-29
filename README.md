@@ -2,14 +2,13 @@
 
 **View the site:** https://rsm-sanekar.github.io/ShreyaAnekarPortfolio/
 
-Personal website with my experience, projects, resume, and blog.
+Personal website with my experience, projects, and blog.
 
 | Page | Link |
 |---|---|
 | About | [Home](https://rsm-sanekar.github.io/ShreyaAnekarPortfolio/) |
 | Experience | [Tesla, Addepar, Fiserv](https://rsm-sanekar.github.io/ShreyaAnekarPortfolio/experience.html) |
 | Projects | [Data engineering, AI agents, and ML projects](https://rsm-sanekar.github.io/ShreyaAnekarPortfolio/projects.html) |
-| Resume | [View or download](https://rsm-sanekar.github.io/ShreyaAnekarPortfolio/resume.html) |
 | Blog | [Analytics write-ups](https://rsm-sanekar.github.io/ShreyaAnekarPortfolio/blog.html) |
 
 ## Featured projects

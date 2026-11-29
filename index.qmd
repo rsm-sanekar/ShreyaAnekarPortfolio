@@ -23,10 +23,10 @@ about:
 
 .nav-cards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
   margin-top: 2.5rem;
-  max-width: 720px;
+  max-width: 520px;
   margin-left: auto;
   margin-right: auto;
 }
@@ -111,11 +111,6 @@ Outside of work, I'm a <strong>competitive chess player</strong> and represented
     <span class="nav-icon">🔬</span>
     <span class="nav-label">Projects</span>
     <span class="nav-desc">Data engineering, AI agents & ML</span>
-  </a>
-  <a href="resume.qmd" class="nav-card">
-    <span class="nav-icon">📄</span>
-    <span class="nav-label">Resume</span>
-    <span class="nav-desc">Download or view inline</span>
   </a>
 </div>
 ```

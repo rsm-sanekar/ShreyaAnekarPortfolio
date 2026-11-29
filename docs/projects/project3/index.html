@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2025-12-01">
-<meta name="description" content="Streamlit analytics app over 10K+ TMDB movie and TV titles with 6 dashboards, popularity and hit-probability models, Prophet genre forecasts, and anomaly detection">
+<meta name="description" content="Real-time Streamlit analytics app over 10K+ TMDB movie and TV titles with 6 dashboards, popularity and hit-probability models, Prophet genre forecasts, and anomaly detection">
 
 <title>Content Intelligence Platform – Shreya Anekar</title>
 <style>
@@ -110,10 +110,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../resume.html"> 
-<span class="menu-text">Resume</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../../blog.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
@@ -147,7 +143,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Streamlit analytics app over 10K+ TMDB movie and TV titles with 6 dashboards, popularity and hit-probability models, Prophet genre forecasts, and anomaly detection
+    Real-time Streamlit analytics app over 10K+ TMDB movie and TV titles with 6 dashboards, popularity and hit-probability models, Prophet genre forecasts, and anomaly detection
   </div>
 </div>
 
@@ -172,7 +168,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>A Streamlit analytics app that turns live TMDB movie and TV data into content strategy insights: what is in the market, what drives performance, where the gaps are, and which content to prioritize next.</p>
+<p>A Streamlit analytics app that turns real-time TMDB movie and TV data into content strategy insights: what is in the market, what drives performance, where the gaps are, and which content to prioritize next.</p>
 </section>
 <section id="problem" class="level2">
 <h2 class="anchored" data-anchor-id="problem">Problem</h2>
@@ -181,7 +177,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="data-pipeline" class="level2">
 <h2 class="anchored" data-anchor-id="data-pipeline">Data pipeline</h2>
 <ul>
-<li>Pulls <strong>10,000+ unique titles</strong> from 11 TMDB endpoints (popular, top rated, now playing, upcoming, on the air, trending, and discover)</li>
+<li>Ingests <strong>10,000+ unique titles</strong> in real time from 11 TMDB API endpoints (popular, top rated, now playing, upcoming, on the air, trending, and discover)</li>
 <li>Fetches requests concurrently through a thread pool with connection pooling, which keeps a full refresh fast</li>
 <li>Deduplicates titles, maps genres, and builds a custom <strong>engagement score</strong> that combines popularity with vote quality weighted by vote count</li>
 <li>Caches results for one hour so navigation and filtering stay responsive</li>

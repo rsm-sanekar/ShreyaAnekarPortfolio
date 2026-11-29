@@ -1,13 +1,13 @@
 ---
 title: "Content Intelligence Platform"
-description: "Streamlit analytics app over 10K+ TMDB movie and TV titles with 6 dashboards, popularity and hit-probability models, Prophet genre forecasts, and anomaly detection"
+description: "Real-time Streamlit analytics app over 10K+ TMDB movie and TV titles with 6 dashboards, popularity and hit-probability models, Prophet genre forecasts, and anomaly detection"
 categories: [Python, Machine Learning, Streamlit, API, Forecasting]
 date: "2025-12-01"
 ---
 
 ## Overview
 
-A Streamlit analytics app that turns live TMDB movie and TV data into content strategy insights: what is in the market, what drives performance, where the gaps are, and which content to prioritize next.
+A Streamlit analytics app that turns real-time TMDB movie and TV data into content strategy insights: what is in the market, what drives performance, where the gaps are, and which content to prioritize next.
 
 ## Problem
 
@@ -15,7 +15,7 @@ Studios and streaming platforms decide what to greenlight, acquire, or promote, 
 
 ## Data pipeline
 
-- Pulls **10,000+ unique titles** from 11 TMDB endpoints (popular, top rated, now playing, upcoming, on the air, trending, and discover)
+- Ingests **10,000+ unique titles** in real time from 11 TMDB API endpoints (popular, top rated, now playing, upcoming, on the air, trending, and discover)
 - Fetches requests concurrently through a thread pool with connection pooling, which keeps a full refresh fast
 - Deduplicates titles, maps genres, and builds a custom **engagement score** that combines popularity with vote quality weighted by vote count
 - Caches results for one hour so navigation and filtering stay responsive
